@@ -1,4 +1,4 @@
-# Hi, I'm Salma Adel 👋
+# Hi, I'm Salma 👋
 
 An ambitious software learner on a journey to become a professional Backend Developer. Currently mastering **Python** and building strong software engineering foundations!
 
