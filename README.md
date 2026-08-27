@@ -1,4 +1,4 @@
-# Hi, I'm Salma 👋
+# Hi, I'm Salma Adel 👋
 
 An ambitious software learner on a journey to become a professional Backend Developer. Currently mastering **Python** and building strong software engineering foundations!
 
@@ -6,9 +6,9 @@ An ambitious software learner on a journey to become a professional Backend Deve
 
 ## 👩‍💻 About Me
 
-[![](https://visitor-badge.laobi.icu/badge?page_id=YOUR_USERNAME.YOUR_USERNAME)](https://github.com/YOUR_USERNAME)
-[![Mail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:your-email@gmail.com)
-[![](https://img.shields.io/github/followers/YOUR_USERNAME?color=27da6b&logo=Handshake&label=Followers)](https://github.com/YOUR_USERNAME?tab=followers)
+[![](https://visitor-badge.laobi.icu/badge?page_id=salma53-0-adel3.salma53-0-adel3)](https://github.com/salma53-0-adel3)
+[![Mail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:sa5958488@gmail.com)
+[![](https://img.shields.io/github/followers/salma53-0-adel3?color=27da6b&logo=Handshake&label=Followers)](https://github.com/salma53-0-adel3?tab=followers)
 
 - 🔭 **Currently working on:** Python fundamentals & daily coding practice.
 - 🌱 **Currently learning:** Python syntax, Object-Oriented Programming (OOP), and Git workflows.
@@ -35,10 +35,10 @@ An ambitious software learner on a journey to become a professional Backend Deve
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="400"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="400"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=salma53-0-adel3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="400"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=salma53-0-adel3&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="400"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="400"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salma53-0-adel3&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="400"/>
 </p>
